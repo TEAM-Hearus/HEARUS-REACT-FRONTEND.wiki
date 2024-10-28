@@ -72,3 +72,8 @@ Hearus의 발전에 기여해 주셔서 감사합니다!
 
 자세한 기여 가이드라인은 [CONTRIBUTING.md](https://github.com/TEAM-Hearus/.github/blob/main/CONTRIBUTING.md)를 참조해 주세요.</br>
 또한 프로젝트에 대한 문의사항이 있으시다면 [ISSUE](https://github.com/TEAM-Hearus/.github/tree/main/ISSUE_TEMPLATE)를 생성해 주세요.
+
+## 주요 기여자
+| FE | FE | Designer |
+|--|--|--|
+|[김나연](https://github.com/Nangniya) |[고은비](https://github.com/koeunbeee)|장연우|
